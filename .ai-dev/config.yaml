@@ -1,0 +1,22 @@
+project:
+  name: coding-code
+  type: ai-dev-tool
+
+models:
+  provider: openai
+  model: gpt-5.3-codex
+  reasoningEffort: medium
+
+execution:
+  maxRounds: 3
+  commandTimeoutSeconds: 120
+  allowModelProjectWrites: false
+  allowShellActions: false
+
+verification:
+  required:
+    - npm run check
+
+memory:
+  summarizeAfterSteps: 3
+  maxContextChars: 60000

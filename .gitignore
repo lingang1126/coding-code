@@ -1,0 +1,7 @@
+.ai-dev/state/
+.ai-dev/artifacts/
+.ai-dev/memory/
+.ai-dev/local.json
+.ai-dev/local.yaml
+node_modules/
+.DS_Store

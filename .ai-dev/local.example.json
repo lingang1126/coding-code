@@ -1,0 +1,9 @@
+{
+  "models": {
+    "provider": "openai",
+    "model": "gpt-5.2-codex",
+    "baseUrl": "https://api.openai.com/v1",
+    "apiKey": "replace-with-your-api-key",
+    "reasoningEffort": "medium"
+  }
+}

@@ -1,0 +1,8 @@
+name: feature
+steps:
+  - planning
+  - exploring
+  - implementing
+  - reviewing
+  - verifying
+  - reporting

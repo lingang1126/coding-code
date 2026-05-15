@@ -1,0 +1,16 @@
+{
+  "name": "coding-code",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "ai-dev": "./packages/cli/bin/ai-dev.js"
+  },
+  "scripts": {
+    "ai": "node ./packages/cli/bin/ai-dev.js",
+    "check": "node --check ./packages/cli/bin/ai-dev.js && node --check ./packages/core/src/orchestrator.js && node --check ./packages/core/src/config.js && node --check ./packages/core/src/model-provider.js && node --check ./packages/core/src/server.js && node --check ./packages/core/src/memory.js && node --check ./packages/core/src/project-snapshot.js && node --check ./packages/core/src/assistant.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
